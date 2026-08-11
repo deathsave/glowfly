@@ -1197,16 +1197,16 @@ sound_player:
             action: play
             loops: 0
     shooter_lane_loaded_hit:
-        glowfly_launch_wait:
+        glowfly_waiting_loop_test:
             action: play
             loops: -1
     s_shooter_lane_inactive:
-        glowfly_launch_wait:
+        glowfly_waiting_loop_test:
             action: stop
-        glowfly_infinity_main:
+        glowfly_loop_test:
             action: play
     ball_ending:
-        glowfly_infinity_main:
+        glowfly_loop_test:
             action: stop
     s_right_inlane_active:
         glowfly_right_inlane:
