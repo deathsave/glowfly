@@ -933,41 +933,50 @@ coils:
         number: 1616-9
         default_pulse_ms: 25
     c_f_lock_post:
-        number: 1616-11
-        default_pulse_ms: 10
-        default_hold_power: .5
-    c_y_lock_post:
         number: 1616-12
         default_pulse_ms: 10
-        default_hold_power: .5
+        default_hold_power: .4
+        max_hold_power: .5
+    c_y_lock_post:
+        number: 1616-11
+        default_pulse_ms: 10
+        default_hold_power: .4
+        max_hold_power: .5
     c_glow_lower:
         number: 3208-0
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_mid:
         number: 3208-1
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_left:
         number: 3208-2
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_right:
         number: 3208-3
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_center:
         number: 3208-6
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_qp_left:
         number: 3208-4
         allow_enable: true
+        default_hold_power: .8
         tags: glow_coil
     c_glow_qp_right:
         number: 3208-5
         allow_enable: true
         tags: glow_coil
+        default_hold_power: .8
     c_glow_shooter_lane:
         number: 3208-7
         allow_enable: true
@@ -1011,6 +1020,7 @@ ball_devices:
         eject_coil_enable_time: 1s
         eject_timeouts: 3s
         tags: y_lock
+
 diverters:
     left_lock_gate:
         activation_coil: c_gate
