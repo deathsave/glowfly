@@ -835,12 +835,11 @@ switches:
         number: 1616-15
         tags: playfield_active
     s_curve_left:
-        number: 3208-26
+        number: 3208-22
         type: NC
         tags: playfield_active
     s_left_lock:
-        number: 3208-25
-        type: NC
+        number: 3208-21
     s_left_approach:
         number: 3208-27
         type: NC
@@ -861,7 +860,7 @@ switches:
         number: 3208-8
         tags: playfield_active
     s_core_left:
-        number: 3208-24
+        number: 3208-20
         type: NC
         tags: playfield_active
     s_core_right:
@@ -888,13 +887,13 @@ switches:
         type: NC
         tags: playfield_active
     s_lane_f:
-        number: 3208-20
+        number: 3208-24
         type: NC
     s_lane_l:
-        number: 3208-21
+        number: 3208-25
         type: NC
     s_lane_y:
-        number: 3208-22
+        number: 3208-26
         type: NC
 
 coils:
@@ -933,11 +932,19 @@ coils:
     c_lock_launcher:
         number: 1616-9
         default_pulse_ms: 25
+    c_f_lock_post:
+        number: 1616-11
+        default_pulse_ms: 10
+        default_hold_power: .5
+    c_y_lock_post:
+        number: 1616-12
+        default_pulse_ms: 10
+        default_hold_power: .5
     c_glow_lower:
         number: 3208-0
         allow_enable: true
         tags: glow_coil
-    c_glow_right:
+    c_glow_mid:
         number: 3208-1
         allow_enable: true
         tags: glow_coil
@@ -945,8 +952,12 @@ coils:
         number: 3208-2
         allow_enable: true
         tags: glow_coil
-    c_glow_center:
+    c_glow_right:
         number: 3208-3
+        allow_enable: true
+        tags: glow_coil
+    c_glow_center:
+        number: 3208-6
         allow_enable: true
         tags: glow_coil
     c_glow_qp_left:
@@ -958,8 +969,11 @@ coils:
         allow_enable: true
         tags: glow_coil
     c_glow_shooter_lane:
-        number: 3208-6
-        default_hold_power: .20
+        number: 3208-7
+        allow_enable: true
+        tags: glow_coil
+        default_hold_power: .2
+
 
 
 ball_devices:
@@ -983,7 +997,20 @@ ball_devices:
         eject_coil: c_lock_launcher
         eject_timeouts: 3s
         tags: lock, launcher
-
+    bd_f_lock:
+        ball_switches: s_lane_f
+        entrance_count_delay: 1s
+        eject_coil: c_f_lock_post
+        eject_coil_enable_time: 1s
+        eject_timeouts: 3s
+        tags: f_lock
+    bd_y_lock:
+        ball_switches: s_lane_y
+        entrance_count_delay: 1s
+        eject_coil: c_y_lock_post
+        eject_coil_enable_time: 1s
+        eject_timeouts: 3s
+        tags: y_lock
 diverters:
     left_lock_gate:
         activation_coil: c_gate
