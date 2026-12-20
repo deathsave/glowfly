@@ -863,6 +863,7 @@ switches:
         tags: playfield_active
     s_left_lock:
         number: 3208-11
+        type: NC
     s_core_left:
         number: 3208-12
         type: NC
