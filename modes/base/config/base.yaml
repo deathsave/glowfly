@@ -469,7 +469,7 @@ light_player:
         cabinet: off
     base_set_stage1:
         outlanes: on
-        ricochet: on
+#        ricochet: on
     player_left_flips_remaining{value==12}:
         l_left_lane_block1: red
         l_left_lane_block2: red
@@ -1118,8 +1118,8 @@ shots:
         switches: s_right_approach
         enable_events: mode_base_started, relight_right_approach
         disable_events: right_approach_shot_hit
-    ricochet_shot:
-        switches: s_ricochet_bumper
+#    ricochet_shot:
+#        switches: s_ricochet_bumper
 
 sequence_shots:
 #    left_approach_fail_shot:

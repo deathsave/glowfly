@@ -74,59 +74,59 @@ lights:
     l_left_sling1:
         number: playfield-2-1
         tags: lamps, gi, slings, a
-    l_ricochet1:
+    l_left_sling2:
         number: playfield-2-2
+        tags: lamps, gi, slings, b
+    l_left_lane2:
+        number: playfield-2-3
+        tags: lamps, gi, lane_indicator, b
+    l_left_lane1:
+        number: playfield-2-4
+        tags: lamps, gi, lane_indicator, a
+    l_ricochet1:
+        number: playfield-2-17
         tags: lamps, gi, ricochet, b
     l_ricochet2:
-        number: playfield-2-3
+        number: playfield-2-18
         tags: lamps, gi, ricochet, a
     l_left_triangle:
-        number: playfield-2-4
+        number: playfield-2-19
         tags: lamps, gi, outlanes, b
-    l_left_sling2:
-        number: playfield-2-5
-        tags: lamps, gi, slings, b
-    l_left_lane1:
-        number: playfield-2-6
-        tags: lamps, gi, lane_indicator, a
-    l_left_lane2:
-        number: playfield-2-7
-        tags: lamps, gi, lane_indicator, b
     l_left_lane_block1:
-        number: playfield-2-8
+        number: playfield-2-5
         tags: lamps, blocks, a
     l_left_lane_block2:
-        number: playfield-2-9
+        number: playfield-2-6
         tags: lamps, blocks, b
     l_left_lane_block3:
-        number: playfield-2-10
+        number: playfield-2-7
         tags: lamps, blocks, a
     l_left_lane_block4:
-        number: playfield-2-11
+        number: playfield-2-8
         tags: lamps, blocks, b
     l_left_lane_block5:
-        number: playfield-2-12
+        number: playfield-2-9
         tags: lamps, blocks, a
     l_left_lane_block6:
-        number: playfield-2-13
+        number: playfield-2-10
         tags: lamps, blocks, b
     l_left_lane_block7:
-        number: playfield-2-14
+        number: playfield-2-11
         tags: lamps, blocks, a
     l_left_lane_block8:
-        number: playfield-2-15
+        number: playfield-2-12
         tags: lamps, blocks, b
     l_left_lane_block9:
-        number: playfield-2-16
+        number: playfield-2-13
         tags: lamps, blocks, a
     l_left_lane_block10:
-        number: playfield-2-17
+        number: playfield-2-14
         tags: lamps, blocks, b
     l_left_lane_block11:
-        number: playfield-2-18
+        number: playfield-2-15
         tags: lamps, blocks, a
     l_left_lane_block12:
-        number: playfield-2-19
+        number: playfield-2-16
         tags: lamps, blocks, b
 #right lower
     l_right_sling1:
@@ -834,16 +834,6 @@ switches:
     s_right_outlane:
         number: 1616-15
         tags: playfield_active
-    s_curve_left:
-        number: 3208-22
-        type: NC
-        tags: playfield_active
-    s_left_lock:
-        number: 3208-21
-    s_left_approach:
-        number: 3208-27
-        type: NC
-        tags: playfield_active
     s_target_g:
         number: 3208-0
         tags: playfield_active
@@ -854,25 +844,35 @@ switches:
         number: 3208-2
         tags: playfield_active
     s_target_w:
-        number: 3208-3
+        number: 3208-13
         tags: playfield_active
     s_ricochet_bumper:
-        number: 3208-8
-        tags: playfield_active
-    s_core_left:
-        number: 3208-20
-        type: NC
+        number: 3208-19
         tags: playfield_active
     s_core_right:
-        number: 3208-19
+        number: 3208-8
         type: NC
         tags: playfield_active
     s_right_approach:
         number: 3208-9
         type: NC
         tags: playfield_active
-    s_center_spinner:
+    s_left_approach:
+        number: 3208-10
+        type: NC
+        tags: playfield_active
+    s_left_lock:
         number: 3208-11
+    s_core_left:
+        number: 3208-12
+        type: NC
+        tags: playfield_active
+    s_curve_left:
+        number: 3208-3
+        type: NC
+        tags: playfield_active
+    s_center_spinner:
+        number: 3208-22
         tags: playfield_active
     s_uramp_left:
         number: 3208-18
