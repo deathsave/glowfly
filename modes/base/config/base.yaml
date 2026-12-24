@@ -1073,8 +1073,6 @@ shots:
         switches: s_curve_left
         delay_switch:
             s_core_right: 2s
-    center_spinner_shot:
-        switches: s_center_spinner
     g_target_shot:
         switches: s_target_g
     l_target_shot:
@@ -1156,9 +1154,7 @@ sequence_shots:
     right_full_core_shot:
         event_sequence: curve_right_core_shot_hit, s_curve_left_active
         sequence_timeout: 2s
-    core_sneak_in:
-        event_sequence: center_spinner_shot_hit, counterwise_core_shot_hit
-        sequence_timeout: 3s
+  
 
 sequences:
     glowfly_shots_sequence:

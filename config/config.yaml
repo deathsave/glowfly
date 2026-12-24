@@ -876,9 +876,6 @@ switches:
         number: 3208-3
         type: NC
         tags: playfield_active
-    s_center_spinner:
-        number: 3208-22
-        tags: playfield_active
     s_uramp_left:
         number: 3208-18
         type: NC
