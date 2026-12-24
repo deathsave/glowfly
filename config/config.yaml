@@ -877,11 +877,11 @@ switches:
         type: NC
         tags: playfield_active
     s_uramp_left:
-        number: 3208-18
+        number: 3208-27
         type: NC
         tags: playfield_active
     s_uramp_right:
-        number: 3208-17
+        number: 3208-28
         type: NC
         tags: playfield_active
     s_lane_f:
